@@ -65,7 +65,7 @@ export const Map = () => {
             autoplay
             className="absolute top-0 md:top-0 right-24 md:right-48 h-12 md:h-24 aspect-square"
           />
-          <AskewStrip className="absolute top-0 md:top-0 right-32 md:right-72 h-12 md:h-24" colorMain="fill-lightGreen" colorBg="fill-darkPurple" />
+          <AskewStrip className="absolute top-0 md:top-0 right-36 md:right-72 h-12 md:h-24" colorMain="fill-lightGreen" colorBg="fill-darkPurple" />
           <NarrowTriangles className="absolute top-0 md:top-0 right-0 md:right-0 h-12 md:h-24 rotate-90" colorMain="fill-darkPurple" colorBg="fill-lightGreen" />
           <DotsTriangle className="absolute top-12 md:top-24 right-12 md:right-24 h-12 md:h-24 -rotate-90" colorMain="fill-orange" colorBg="fill-transparent" />
           <DotLottieReact
@@ -92,7 +92,7 @@ export const Map = () => {
           <Arc className="absolute bottom-0 md:bottom-0 left-16 md:left-32 h-8 md:h-16 -rotate-90" colorMain="fill-lightGreen" />
           <div className="absolute bottom-0 md:bottom-0 left-24 md:left-48 h-12 w-12 md:h-24 md:w-24 bg-lightGreen" />
           <Arc className="absolute bottom-0 md:bottom-0 left-24 md:left-48 h-8 md:h-16" colorMain="fill-darkPurple" />
-          <DotsTriangle className="absolute bottom-0 md:bottom-0 left-32 md:left-72 h-12 md:h-24 rotate-90" colorMain="fill-orange" colorBg="fill-transparent" />
+          <DotsTriangle className="absolute bottom-0 md:bottom-0 left-36 md:left-72 h-12 md:h-24 rotate-90" colorMain="fill-orange" colorBg="fill-transparent" />
           <Rays className="absolute bottom-12 md:bottom-24 left-0 md:left-0 h-24 md:h-48 -scale-y-100" colorMain="stroke-orange" colorBg="fill-darkPurple" />
         </div>
       </div>

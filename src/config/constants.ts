@@ -5,6 +5,7 @@ export const MAJALES_TIME = "";
 export const KING_QUEEN_REGISTRATION_DATE = new Date('2024-04-01');
 export const COPYRIGHT_TEXT = `©Studentská unie utb - ${MAJALES_DATE.getFullYear()}`;
 //export const COPYRIGHT_TEXT = `©Studentská unie utb - 2025`;
+export const MAJALES_YEAR = MAJALES_DATE.getFullYear();
 export const MAJALES_TITLE = 'Majáles UTB Zlín';
 
 export const INSTAGRAM_URL = 'https://www.instagram.com/majalesutb';

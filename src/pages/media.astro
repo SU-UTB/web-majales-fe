@@ -3,48 +3,18 @@ import { GetOurLogoSection } from '../components/media/GetOurLogoSection';
 import Layout from '../components/shared/Layout.astro';
 import { SectionHero } from '../components/shared/SectionHero';
 import { UpperFooter } from '../components/shared/UpperFooter';
+import { MAJALES_YEAR } from '../config/constants';
 
 const metaTags = {
-  title: 'Média | Majáles UTB',
+  title: `Média | Majáles UTB ${MAJALES_YEAR}`,
   description: 'Podklady pro novináře a logomanuál Majálesu UTB ke stažení.',
   //image: '/meta_image.jpg',
-};
-
-// Konfigurace barev pro Hero sekci - sjednoceno napříč celým webem
-const heroColors = {
-  // --- LEFT SIDE ---
-  dateRectColor: 'fill-violet',
-  BottomLeftTriangleUpper: 'fill-lightPink',
-  BottomLeftTriangleLower: 'fill-pink',
-  BottomLeftSquareStarMain: 'fill-pink',
-  BottomLeftSquareStarSec: 'fill-lightPink',
-  BottomLeftSquareCircleMainLeft: 'fill-violet',
-  BottomLeftSquareCircleMainRight: 'fill-violet',
-  BottomLeftSquareCircleSecLeft: 'fill-lightPink',
-  BottomLeftSquareCircleSecRight: 'fill-pink',
-
-  // --- RIGHT SIDE & BOTTOM ---
-  BottomRightTriangleLeft: 'fill-lightPink',
-  timeRectColor: 'fill-violet',
-  BottomRightLightning: 'fill-violet',
-  BottomRightSquareCircleMainLeft: 'fill-violet',
-  BottomRightSquareCircleMainRight: 'fill-pink',
-  BottomRightSquareCircleSecLeft: 'fill-lightPink',
-  BottomRightSquareCircleSecRight: 'fill-lightPink',
-  BottomRightTriangleRight: 'fill-pink',
-
-  // --- TOP ---
-  TopRightTriangleUpper: 'fill-pink',
-  TopRightSquareStar45Main: 'fill-violet',
-  TopRightSquareStar45Sec: 'fill-lightPink',
-  TopRightLeftArrowMain: 'fill-pink',
-  TopRightLeftArrowSec: 'fill-lightPink',
 };
 ---
 
 <Layout {...metaTags}>
   {/* Předání sjednocených barev */}
-  <SectionHero {...heroColors} />
+  <SectionHero />
 
   <GetOurLogoSection client:visible />
 
