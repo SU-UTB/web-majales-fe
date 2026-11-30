@@ -9,6 +9,7 @@ import { Rays } from "../svg/shapes/Rays";
 import { SquaredSquare } from "../svg/shapes/SquaredSquare";
 import { Traverse } from "../svg/shapes/Traverse";
 import { Container } from "./Container";
+import { MAJALES_YEAR } from "../../config/constants";
 
 export const SectionHero = () => {
   return (
@@ -18,6 +19,7 @@ export const SectionHero = () => {
     >
       <Container>
         <div className="relative z-10 flex justify-center px-4 sm:px-8 w-full">
+          <h1 className="sr-only">Majáles UTB {MAJALES_YEAR}</h1>
           <MajalesHeadline className="w-[85vw] max-w-[320px] sm:max-w-[480px] md:max-w-[620px] lg:max-w-[750px] xl:max-w-[850px]" />
         </div>
       </Container>
