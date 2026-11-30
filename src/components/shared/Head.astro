@@ -13,7 +13,6 @@ const defaultImage16x9 = new URL('/assets/img/meta-image-16x9.jpg', Astro.site);
 const defaultImage4x3 = new URL('/assets/img/meta-image-4x3.jpg', Astro.site);
 const defaultImage1x1 = new URL('/assets/img/meta-image-1x1.jpg', Astro.site);
 
-// Ujisti se, že socialImageURL vrací absolutní cestu (včetně domény)
 const socialImageURL = Astro.props.image ? new URL(Astro.props.image, Astro.site) : defaultImage16x9;
 
 // Pole obrázků pro Schema.org Event (doporučeno pro Google vyhledávání)
@@ -95,8 +94,7 @@ const schemas = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  
+
   <title>{Astro.props.title}</title>
 
   <meta name="robots" content="index, follow" />
@@ -106,11 +104,26 @@ const schemas = [
   <meta name="copyright" content={COPYRIGHT_TEXT} />
   <meta name="keywords" content={`Majáles UTB, Zlín, festival, studenti, hudba, kapely, ${MAJALES_DATE.getFullYear()}, Univerzita Tomáše Bati`} />
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="196x196" href="/favicon/favicon-196x196.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="/favicon/favicon-128.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-touch-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-touch-icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-touch-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-touch-icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-touch-icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-touch-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-touch-icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-touch-icon-57x57.png" />
   <link rel="manifest" href="/favicon/site.webmanifest" />
-  <link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#5bbad5" />
+  <link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#ff785a" />
+  <meta name="msapplication-config" content="/favicon/browserconfig.xml" />
+  <meta name="msapplication-TileImage" content="/favicon/mstile-144x144.png" />
+  <meta name="msapplication-TileColor" content="#fffbd6" />
   <meta name="theme-color" content="#fffbd6" />
 
   <link rel="canonical" href={canonicalURL} />
@@ -124,15 +137,16 @@ const schemas = [
   <meta property="og:description" content={Astro.props.description} />
   <meta property="og:image" content={socialImageURL} />
   <meta property="og:image:alt" content={Astro.props.title} />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
 
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content={canonicalURL} />
-  <meta property="twitter:title" content={Astro.props.title} />
-  <meta property="twitter:description" content={Astro.props.description} />
-  <meta property="twitter:image" content={socialImageURL} />
-  <meta property="twitter:image:alt" content={Astro.props.title} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content={canonicalURL} />
+  <meta name="twitter:title" content={Astro.props.title} />
+  <meta name="twitter:description" content={Astro.props.description} />
+  <meta name="twitter:image" content={socialImageURL} />
+  <meta name="twitter:image:alt" content={Astro.props.title} />
 
   <script type="application/ld+json" set:html={JSON.stringify(schemas)} />
 
