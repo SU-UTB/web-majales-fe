@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { CAN_SHOW_HARMONOGRAM, MAJALES_DATE } from '../../config/constants';
 import { barumStage, utbTrinityStage } from '../../data/harmonogram';
 import { Arc } from '../svg/shapes/Arc';

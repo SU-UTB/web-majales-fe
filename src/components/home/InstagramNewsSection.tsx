@@ -28,6 +28,7 @@ export const InstagramNewsSection = ({ igFeed }: Props) => {
               src={media_url}
               alt="Instagram feed"
               loading="lazy"
+              decoding="async"
             />
           </a>
         ))}

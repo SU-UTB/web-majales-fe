@@ -1,4 +1,4 @@
-import { DotLottieReact } from "@lottiefiles/dotlottie-react";
+import { DotLottieReact } from "../shared/LazyDotLottie";
 import { AskewStrip } from "../svg/shapes/AskewStrip";
 import { DotsTriangle } from "../svg/shapes/DotsTriangle";
 import { NarrowTriangles } from "../svg/shapes/NarrowTriangles";

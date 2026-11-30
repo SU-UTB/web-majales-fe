@@ -78,6 +78,9 @@ export const GalleryPreview: React.FC = () => {
                         src={col.images[0].src}
                         alt="Majáles UTB momentka"
                         loading="lazy"
+                        decoding="async"
+                        width={320}
+                        height={260}
                         className="w-full h-full object-cover"
                         draggable={false}
                       />
@@ -87,6 +90,9 @@ export const GalleryPreview: React.FC = () => {
                         src={col.images[1].src}
                         alt="Majáles UTB momentka"
                         loading="lazy"
+                        decoding="async"
+                        width={320}
+                        height={260}
                         className="w-full h-full object-cover"
                         draggable={false}
                       />

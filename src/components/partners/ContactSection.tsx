@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import bea from '../../assets/img/contacts/bea.webp?url';
 import lucka from '../../assets/img/contacts/lucka.webp?url';
 import { ContactItem } from '../contacts/ContactItem';

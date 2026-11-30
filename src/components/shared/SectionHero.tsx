@@ -1,4 +1,4 @@
-import { DotLottieReact } from "@lottiefiles/dotlottie-react";
+import { DotLottieReact } from "./LazyDotLottie";
 import { MajalesHeadline } from "../svg/MajalesHeadline";
 import { Arc } from "../svg/shapes/Arc";
 import { BublyCircles } from "../svg/shapes/BublyCircles";

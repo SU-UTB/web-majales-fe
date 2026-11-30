@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { doprovodnyProgram } from '../../data/doprovodnyProgram';
 import { SectionContainer } from '../shared/SectionContainer';
 import { Arc } from '../svg/shapes/Arc';

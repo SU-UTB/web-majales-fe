@@ -1,5 +1,6 @@
 @font-face {
   font-family: 'Ladislav';
+  font-display: swap;
   src:
     local('Ladislav-Light'),
     url('../assets/fonts/LadislavLight.woff2') format('woff2');
@@ -14,6 +15,7 @@
     url('../assets/fonts/Ladislav.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -23,6 +25,7 @@
     url('../assets/fonts/LadislavSemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -32,11 +35,13 @@
     url('../assets/fonts/Ladislav-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
+  font-display: swap;
 }
 
 /* Ladislav Reversed font-family */
 @font-face {
   font-family: 'Ladislav Reversed';
+  font-display: swap;
   src:
     local('LadislavLightReversed'),
     url('../assets/fonts/LadislavLightReversed.woff2') format('woff2');
@@ -51,6 +56,7 @@
     url('../assets/fonts/LadislavReversed.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -60,6 +66,7 @@
     url('../assets/fonts/LadislavSemiBoldReversed.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -69,4 +76,5 @@
     url('../assets/fonts/LadislavReversed-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
+  font-display: swap;
 }

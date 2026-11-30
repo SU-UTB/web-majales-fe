@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { visiblePartnerCategories } from '../../data/partners';
 import { SectionContainer } from '../shared/SectionContainer';
 import { AskewStrip } from '../svg/shapes/AskewStrip';

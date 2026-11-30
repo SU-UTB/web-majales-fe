@@ -1,4 +1,5 @@
 import type { CookieConsentConfig } from 'vanilla-cookieconsent';
+import { loadGoogleAnalytics } from '../../analytics';
 
 export const config: CookieConsentConfig = {
   root: '#cc-container',
@@ -31,6 +32,7 @@ export const config: CookieConsentConfig = {
               ad_user_data: 'granted',
               ad_personalization: 'granted',
             });
+            loadGoogleAnalytics();
           },
           onReject: () => {
             window.gtag('consent', 'update', {

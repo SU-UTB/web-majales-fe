@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { harmonogramAStage, harmonogramBStage } from '../../data/harmonogram';
 import { SectionContainer } from '../shared/SectionContainer';
 import { Arc } from '../svg/shapes/Arc';

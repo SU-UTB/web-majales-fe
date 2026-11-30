@@ -32,6 +32,9 @@ export const SinglePartnerItem = ({
           <img
             src={img}
             alt={alt}
+            width={340}
+            height={112}
+            decoding="async"
             className={`${sizeClasses[size]} w-auto object-contain transition-transform duration-200 hover:scale-105`}
             loading="lazy"
           />
