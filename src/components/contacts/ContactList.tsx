@@ -116,21 +116,29 @@ export const ContactList = () => {
 
         {/* Úroveň 1: Projektové manažerky */}
         {level1Contacts.length > 0 && (
-          <div className="w-full max-w-4xl mb-12 sm:mb-16 md:mb-20 flex justify-center">
+          <div className="w-full max-w-4xl pb-10 sm:pb-14 md:pb-16 flex justify-center">
             {renderContactGrid(level1Contacts, 2, 'gap-8 sm:gap-12 md:gap-16')}
           </div>
         )}
 
+        {level1Contacts.length > 0 && level2Contacts.length > 0 && (
+          <div className="w-full max-w-md border-t border-lightGreen/50" />
+        )}
+
         {/* Úroveň 2: Sekční manažeři */}
         {level2Contacts.length > 0 && (
-          <div className="w-full mb-12 sm:mb-16 md:mb-20 flex justify-center">
+          <div className="w-full pt-10 sm:pt-14 md:pt-16 pb-10 sm:pb-14 md:pb-16 flex justify-center">
             {renderContactGrid(level2Contacts, 3, 'gap-x-8 lg:gap-x-12 gap-y-10 sm:gap-y-12')}
           </div>
         )}
 
+        {level2Contacts.length > 0 && level3Contacts.length > 0 && (
+          <div className="w-full max-w-md border-t border-lightGreen/50" />
+        )}
+
         {/* Úroveň 3: Koordinátoři a dílčí sekce */}
         {level3Contacts.length > 0 && (
-          <div className="w-full mb-14 sm:mb-18 md:mb-24 flex justify-center">
+          <div className="w-full pt-10 sm:pt-14 md:pt-16 pb-12 sm:pb-16 md:pb-20 flex justify-center">
             {renderContactGrid(level3Contacts, 3, 'gap-x-8 lg:gap-x-12 gap-y-8 sm:gap-y-10')}
           </div>
         )}
