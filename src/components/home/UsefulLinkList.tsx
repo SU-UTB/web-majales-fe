@@ -1,5 +1,5 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
-import { useState } from 'react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
+import { useEffect, useRef, useState } from 'react';
 import { questions } from '../../data/questions';
 import { Arc } from '../svg/shapes/Arc';
 import { SunSquare } from '../svg/shapes/SunSquare';
@@ -17,6 +17,26 @@ import { DotsTriangle } from '../svg/shapes/DotsTriangle';
 
 export const UsefulLinkList = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0); // Default 0 (1st question) open as in the design, or null
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '200px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const handleToggle = (index: number) => {
     setOpenIndex((prev) => (prev === index ? null : index));
@@ -24,6 +44,7 @@ export const UsefulLinkList = () => {
 
   return (
     <section
+      ref={sectionRef}
       id="otazky-a-odpovedi"
       className="bg-yellow relative pt-24 pb-48 sm:pt-36 sm:pb-56 md:pt-48 md:pb-60 lg:pt-44 lg:pb-60 overflow-hidden"
     >
@@ -33,12 +54,14 @@ export const UsefulLinkList = () => {
           {/* Levá část: Lottie animace obličeje (zatím DotsSquare lottie placeholder) */}
           <div className="lg:col-span-5 flex justify-center items-center">
             <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-60 md:h-60 lg:w-72 lg:h-72 flex items-center justify-center">
-              <DotLottieReact
-                src="/animations/lada_dark_purple.json"
-                loop
-                autoplay
-                className="w-full h-full object-contain"
-              />
+              {isVisible && (
+                <DotLottieReact
+                  src="/animations/lada_dark_purple.lottie"
+                  loop
+                  autoplay
+                  className="w-full h-full object-contain"
+                />
+              )}
             </div>
           </div>
 

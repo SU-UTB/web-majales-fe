@@ -3,9 +3,11 @@ import React from 'react';
 interface GalleryImageItemProps {
   imageSrc: string;
   onClick: () => void;
+  width?: number;
+  height?: number;
 }
 
-export const GalleryImageItem: React.FC<GalleryImageItemProps> = ({ imageSrc, onClick }) => {
+export const GalleryImageItem: React.FC<GalleryImageItemProps> = ({ imageSrc, onClick, width, height }) => {
   return (
     <div className="mb-4 break-inside-avoid">
       <button
@@ -17,6 +19,8 @@ export const GalleryImageItem: React.FC<GalleryImageItemProps> = ({ imageSrc, on
         <img
           src={imageSrc}
           alt="Momentka z Majálesu UTB"
+          width={width}
+          height={height}
           loading="lazy"
           decoding="async"
           draggable={false}

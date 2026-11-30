@@ -12,7 +12,7 @@ import { DotsSquare } from '../svg/shapes/DotsSquare';
 import { SquaredSquare } from '../svg/shapes/SquaredSquare';
 import { DotsTriangle } from '../svg/shapes/DotsTriangle';
 import { OpenTriangles } from '../svg/shapes/OpenTriangles';
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 
 export const BandListSection = () => {
   // Use null as initial state to represent "time not fetched yet"

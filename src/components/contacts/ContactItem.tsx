@@ -60,7 +60,10 @@ export const ContactItem = ({
           <img
             src={photo}
             alt={name}
+            width={128}
+            height={128}
             loading="lazy"
+            decoding="async"
             className={`${photoSizeClass} rounded-full object-cover shadow-sm ring-2 ring-lightGreen/40 transform transition-transform duration-200 hover:scale-105`}
           />
         </div>

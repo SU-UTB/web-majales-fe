@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 
 interface HeadlineProps {
   width?: number;
@@ -19,10 +19,11 @@ export const MajalesHeadline = ({
       style={width ? { maxWidth: `${width}px` } : undefined}
     >
       <DotLottieReact
-        src="/animations/lada_to_majales.json"
+        src="/animations/lada_to_majales.lottie"
         loop={loop}
         autoplay={autoplay}
         className="w-full h-auto"
+        canvasClassName="w-full h-auto"
         renderConfig={{
           autoResize: true,
         }}

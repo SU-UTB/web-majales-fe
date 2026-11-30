@@ -1,8 +1,6 @@
-import { AnimatePresence, motion } from 'framer-motion';
-import { Twirl as Hamburger } from 'hamburger-react';
 import { useEffect, useState } from 'react';
 import { INSTAGRAM_URL } from '../../config/constants';
-import { mobNavItemVariants, navItems } from '../../data/header';
+import { navItems } from '../../data/header';
 import { NavLink } from '../header/NavLink';
 import { NavLogo } from '../header/NavLogo';
 import { Lada } from '../svg/Lada';
@@ -48,43 +46,40 @@ export const Header = () => {
 
             <button
               type="button"
-              className="focus:outline-none"
+              className="flex size-11 items-center justify-center focus:outline-none"
+              aria-label={isOpen ? 'Zavřít navigaci' : 'Otevřít navigaci'}
+              aria-expanded={isOpen}
+              onClick={() => setIsOpen((open) => !open)}
               data-track-event="click"
               data-track-category="Header"
               data-track-label="Header/MobileMenuToggle"
             >
-              <Hamburger rounded toggled={isOpen} toggle={setIsOpen} />
+              <span className="relative block h-6 w-7" aria-hidden="true">
+                <span className={`absolute left-0 top-1 h-0.5 w-7 bg-yellow transition-transform ${isOpen ? 'translate-y-2 rotate-45' : ''}`} />
+                <span className={`absolute left-0 top-3 h-0.5 w-7 bg-yellow transition-opacity ${isOpen ? 'opacity-0' : ''}`} />
+                <span className={`absolute left-0 top-5 h-0.5 w-7 bg-yellow transition-transform ${isOpen ? '-translate-y-2 -rotate-45' : ''}`} />
+              </span>
             </button>
           </div>
 
           {isOpen && (
-            <AnimatePresence>
-              <motion.ul
-                className="flex flex-col items-center justify-start pt-12 sm:pt-16 gap-y-6 lg:hidden absolute top-full left-0 w-full h-[100svh] bg-darkPurple z-20"
-                variants={mobNavItemVariants}
-                initial="hidden"
-                animate="visible"
-                exit="hidden"
-              >
-                {navItems.map((navItem) => (
-                  <motion.li key={navItem.text} variants={mobNavItemVariants}>
-                    <NavLink
-                      {...navItem}
-                      isActive={isLinkActive(navItem.linkTo)}
-                      onClick={() => setIsOpen(false)}
-                      data-track-event="click"
-                      data-track-category="Header"
-                      data-track-label={`Header/Mobile/${navItem.text}`}
-                    />
-                  </motion.li>
-                ))}
-
-                {/* Mobile Instagram */}
-                <motion.li variants={mobNavItemVariants} className="mt-4 [&>svg]:w-8 [&>svg]:h-8">
-                    <Lada fillColor="fill-yellow group-hover:fill-lightGreen duration-200" />
-                </motion.li>
-              </motion.ul>
-            </AnimatePresence>
+            <ul className="flex flex-col items-center justify-start gap-y-6 pt-12 sm:pt-16 lg:hidden absolute top-full left-0 w-full h-[100svh] bg-darkPurple z-20">
+              {navItems.map((navItem) => (
+                <li key={navItem.text}>
+                  <NavLink
+                    {...navItem}
+                    isActive={isLinkActive(navItem.linkTo)}
+                    onClick={() => setIsOpen(false)}
+                    data-track-event="click"
+                    data-track-category="Header"
+                    data-track-label={`Header/Mobile/${navItem.text}`}
+                  />
+                </li>
+              ))}
+              <li className="mt-4 [&>svg]:w-8 [&>svg]:h-8">
+                <Lada fillColor="fill-yellow group-hover:fill-lightGreen duration-200" />
+              </li>
+            </ul>
           )}
 
           {/* Centered Desktop NavItems */}

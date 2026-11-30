@@ -8,8 +8,29 @@ declare global {
   interface Window {
     dataLayer: any[];
     gtag: (...args: any[]) => void;
+    __GA_MEASUREMENT_ID?: string;
+    __GA_LOADED?: boolean;
   }
 }
+
+export const loadGoogleAnalytics = () => {
+  if (typeof window === 'undefined' || window.__GA_LOADED) return;
+
+  const measurementId = window.__GA_MEASUREMENT_ID;
+  if (!measurementId) return;
+
+  window.__GA_LOADED = true;
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+  document.head.appendChild(script);
+
+  window.gtag('js', new Date());
+  window.gtag('config', measurementId, {
+    anonymize_ip: true,
+    transport_type: 'beacon',
+  });
+};
 
 /**
  * Tracks a custom event with a category, label, and action.

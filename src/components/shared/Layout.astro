@@ -15,7 +15,7 @@ type Props = HeadProps;
   <Head {...Astro.props} />
   <body class="text-p-mobile lg:text-p bg-yellow relative">
     
-    <Header client:only />
+    <Header client:load />
     
     <main transition:animate="fade">
       <slot />

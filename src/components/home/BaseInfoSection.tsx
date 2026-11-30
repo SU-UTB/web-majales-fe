@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { useState } from 'react';
 import { Arc } from '../svg/shapes/Arc';
 import { OpenTriangles } from '../svg/shapes/OpenTriangles';

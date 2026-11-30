@@ -8,7 +8,7 @@ import { AskewStrip } from '../svg/shapes/AskewStrip';
 import { SquaredSquare } from '../svg/shapes/SquaredSquare';
 import { DotsTriangle } from '../svg/shapes/DotsTriangle';
 import { OpenTriangles } from '../svg/shapes/OpenTriangles';
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 
 export const MapSection = () => {
   return (
@@ -23,6 +23,10 @@ export const MapSection = () => {
           <img
             src={mapa}
             alt="Mapa areálu Majáles UTB"
+            width={800}
+            height={600}
+            loading="lazy"
+            decoding="async"
             className="w-full h-auto rounded-lg"
           />
         </div>

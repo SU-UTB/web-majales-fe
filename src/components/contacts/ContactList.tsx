@@ -1,4 +1,4 @@
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 import { contacts } from '../../data/contacts';
 import { Arc } from '../svg/shapes/Arc';
 import { BublyCircles } from '../svg/shapes/BublyCircles';

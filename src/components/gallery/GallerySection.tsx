@@ -11,7 +11,7 @@ import { Keyboard } from '../svg/shapes/Keyboard';
 import { Rays } from '../svg/shapes/Rays';
 import { SquaredSquare } from '../svg/shapes/SquaredSquare';
 import { TitsWithNipples } from '../svg/shapes/TitsWithNipples';
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import { DotLottieReact } from '../shared/LazyDotLottie';
 
 const getFileNameFromSrc = (src: string) => {
   const parts = src.split('/');
@@ -57,6 +57,8 @@ export const GallerySection: React.FC = () => {
             <GalleryImageItem
               key={index}
               imageSrc={img.src}
+              width={img.width}
+              height={img.height}
               onClick={() => openLightbox(index)}
             />
           ))}
